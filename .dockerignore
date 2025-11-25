@@ -1,0 +1,49 @@
+# ===== .dockerignore =====
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+*.iml
+.vscode
+.settings
+.classpath
+.project
+
+# Maven
+**/target/
+.mvn
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentation
+README.md
+docs/
+*.md
+
+# Test files
+**/src/test/
+
+# Node (if exists)
+node_modules/
+npm-debug.log
+
+# Data
+data/
+*.db
